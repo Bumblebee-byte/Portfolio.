@@ -1,0 +1,10 @@
+ <li><Code size={20} /> Java, C++, JavaScript</li>
+                            <li><Wind size={20} /> ReactJs & Tailwind CSS</li>
+                            <li><Database size={20} /> PostgreSQL (MySQL)</li>
+                            <li><Smartphone size={20} /> Web & Mobile Design</li>
+
+                            {/* Skills from the image */}
+                            <li><ShieldCheck size={20} /> Cybersecurity & Web Security</li>
+                            <li><BarChart2 size={20} /> Data Analysis & Presentation</li>
+                            <li><Briefcase size={20} /> Business Process Analysis</li>
+                            <li><MessageSquare size={20} /> Technical Communication</li>
